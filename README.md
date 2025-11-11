@@ -1,4 +1,4 @@
-# Social Network Analysis - Community Detection Experimentsupdat
+# Social Network Analysis - Community Detection Experiments
 
 ## Enhancing Community Detection in Social Networks: Addressing Scalability and Interpretability Challenges in Deep Learning Approaches
 
